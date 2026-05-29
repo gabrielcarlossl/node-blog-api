@@ -1,6 +1,9 @@
 // Middlewares de autenticação para proteger rotas que exigem autenticação. 
 // Esses middlewares verificam se o token JWT enviado na requisição é válido e se o usuário tem as permissões necessárias para acessar a rota.
 
+const jwt = require('jsonwebtoken')
+const JWT_SECRETE_KEY = process.env.JWT_SECRETE_KEY
+
 // Verificar se está autenticado
 
 function authenticateToken(req, res, next) {
