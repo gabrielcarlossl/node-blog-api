@@ -7,7 +7,7 @@
     "start": "node src/server.js"
   },
   "keywords": [],
-  "author": "",
+  "author": "gabrielcarlossl",
   "license": "ISC",
   "description": "",
   "dependencies": {
